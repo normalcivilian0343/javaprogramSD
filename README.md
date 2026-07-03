@@ -11,6 +11,6 @@ The project includes:
 - If-else pathways. 
 
 This was a pretty simple project, with not many choices to be made, however, I decided to use if-elses, over loops, to create a simpler, more straightforward program.  
-Thank you to "Starting Out WIth Java" by Tony Gaddis, as this is what taught me to code!
+Thank you to "Starting Out With Java" by Tony Gaddis, as this is what taught me to code!
 Enjoy!!  
 
